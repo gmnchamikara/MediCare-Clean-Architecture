@@ -1,0 +1,9 @@
+com.mad.medicare.feature.auth-pngs-0 C:\Users\Nuwan Chamikara\Downloads\MediCare-Clean Architecture + MVVM + Modular Architecture + Domain-Driven Design (DDD) architeture\feature\auth\build\generated\res\pngs\debug
+com.mad.medicare.feature.auth-updated_navigation_xml-1 C:\Users\Nuwan Chamikara\Downloads\MediCare-Clean Architecture + MVVM + Modular Architecture + Domain-Driven Design (DDD) architeture\feature\auth\build\generated\updated_navigation_xml\debug
+com.mad.medicare.feature.auth-mergeDebugResources-2 C:\Users\Nuwan Chamikara\Downloads\MediCare-Clean Architecture + MVVM + Modular Architecture + Domain-Driven Design (DDD) architeture\feature\auth\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.mad.medicare.feature.auth-mergeDebugResources-3 C:\Users\Nuwan Chamikara\Downloads\MediCare-Clean Architecture + MVVM + Modular Architecture + Domain-Driven Design (DDD) architeture\feature\auth\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.mad.medicare.feature.auth-debug-4 C:\Users\Nuwan Chamikara\Downloads\MediCare-Clean Architecture + MVVM + Modular Architecture + Domain-Driven Design (DDD) architeture\feature\auth\build\intermediates\merged_res\debug\mergeDebugResources
+com.mad.medicare.feature.auth-debug-5 C:\Users\Nuwan Chamikara\Downloads\MediCare-Clean Architecture + MVVM + Modular Architecture + Domain-Driven Design (DDD) architeture\feature\auth\build\intermediates\packaged_res\debug\packageDebugResources
+com.mad.medicare.feature.auth-debug-6 C:\Users\Nuwan Chamikara\Downloads\MediCare-Clean Architecture + MVVM + Modular Architecture + Domain-Driven Design (DDD) architeture\feature\auth\src\debug\res
+com.mad.medicare.feature.auth-main-7 C:\Users\Nuwan Chamikara\Downloads\MediCare-Clean Architecture + MVVM + Modular Architecture + Domain-Driven Design (DDD) architeture\feature\auth\src\main\res
+gradleHome-0 C:\Users\Nuwan Chamikara\.gradle

@@ -1,0 +1,6 @@
+- `[x]` Step 1: Update dependencies (`build.gradle.kts`) for Navigation, ViewModel, Icons, Coroutines
+- `[x]` Step 2: Implement Domain Layer (Entities, Value Objects, Repository Interfaces, Use Cases)
+- `[x]` Step 3: Implement Data Layer (In-memory reactive repository with mock data for Sri Lankan online pharmacy)
+- `[x]` Step 4: Implement Presentation Layer - ViewModels (Auth, Catalog, Cart, Prescription, Checkout, Orders, Support, Profile)
+- `[x]` Step 5: Implement UI Presentation - Screens & Components (Theme, Navigation, Auth, Home, Catalog, Product Detail, Cart, Prescription, Checkout, Orders, Tracking, Articles, FAQ, Support, Profile)
+- `[x]` Step 6: Gradle build and verification
